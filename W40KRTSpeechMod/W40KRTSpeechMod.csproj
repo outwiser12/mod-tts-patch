@@ -1,0 +1,98 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <!--Project was exported from assembly: G:\Games\Warhammer.40000.Rogue.Trader.v1.4.1.229\game\Modding\W40KRTSpeechMod\W40KRTSpeechMod.dll-->
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{EB12A994-1992-4217-A313-444FE6F2EA89}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AssemblyName>W40KRTSpeechMod</AssemblyName>
+    <TargetFrameworkVersion>v4.8.1</TargetFrameworkVersion>
+    <ApplicationVersion>0.9.8.0</ApplicationVersion>
+    <FileAlignment>512</FileAlignment>
+    <RootNamespace>SpeechMod</RootNamespace>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="System\Runtime\CompilerServices\RefSafetyRulesAttribute.cs" />
+    <Compile Include="System\Runtime\CompilerServices\IgnoresAccessChecksToAttribute.cs" />
+    <Compile Include="Constants.cs" />
+    <Compile Include="Main.cs" />
+    <Compile Include="Settings.cs" />
+    <Compile Include="Voice\AppleSpeech.cs" />
+    <Compile Include="Voice\VoiceType.cs" />
+    <Compile Include="Voice\ISpeech.cs" />
+    <Compile Include="Voice\PhoneticDictionary.cs" />
+    <Compile Include="Voice\SpeechExtensions.cs" />
+    <Compile Include="Voice\WindowsSpeech.cs" />
+    <Compile Include="Unity\AppleVoiceUnity.cs" />
+    <Compile Include="Unity\ButtonFactory.cs" />
+    <Compile Include="Unity\MenuGUI.cs" />
+    <Compile Include="Unity\TextMeshProValues.cs" />
+    <Compile Include="Unity\WindowsVoiceUnity.cs" />
+    <Compile Include="Unity\Extensions\Hooks.cs" />
+    <Compile Include="Unity\Extensions\Transforms.cs" />
+    <Compile Include="Unity\Extensions\UIHelper.cs" />
+    <Compile Include="Patches\BarkPlayer_Patch.cs" />
+    <Compile Include="Patches\BarkExtensions.cs" />
+    <Compile Include="Patches\BookEventView_Patch.cs" />
+    <Compile Include="Patches\CharGenCareerPhaseDetailedPCView_Patch.cs" />
+    <Compile Include="Patches\CharInfoStoriesView_Patch.cs" />
+    <Compile Include="Patches\CharInfoSummaryPCView_Patch.cs" />
+    <Compile Include="Patches\DialogAnswerBaseView_Patch.cs" />
+    <Compile Include="Patches\DialogController_Patch.cs" />
+    <Compile Include="Patches\DialogPCView_Patch.cs" />
+    <Compile Include="Patches\Dialog_Patch.cs" />
+    <Compile Include="Patches\Encyclopedia_Patch.cs" />
+    <Compile Include="Patches\JounalRumor_Patch.cs" />
+    <Compile Include="Patches\JournalQuest_Patch.cs" />
+    <Compile Include="Patches\LoadingScreenBaseView_Patch.cs" />
+    <Compile Include="Patches\MainMenuPCView_Patch.cs" />
+    <Compile Include="Patches\MessageBoxPCView_Patch.cs" />
+    <Compile Include="Patches\NewGamePhaseStoryBaseView_Patch.cs" />
+    <Compile Include="Patches\SaveSlotBaseView_Patch.cs" />
+    <Compile Include="Patches\ShipNameAndPortraitPCView_Patch.cs" />
+    <Compile Include="Patches\ShipPCView_Patch.cs" />
+    <Compile Include="Patches\ShipPostsView_Patch.cs" />
+    <Compile Include="Patches\TermsOfUsePCView_Patch.cs" />
+    <Compile Include="Patches\Tooltip_Patch.cs" />
+    <Compile Include="Patches\TutorialWindowView_Patch_Small.cs" />
+    <Compile Include="Patches\TutorialWindowView_Patch_Big.cs" />
+    <Compile Include="Localization\ModLocalizationManager.cs" />
+    <Compile Include="Localization\ModLocalizationPack.cs" />
+    <Compile Include="Localization\ModLocalizationEntry.cs" />
+    <Compile Include="KeyBinds\PlaybackStop.cs" />
+    <Compile Include="KeyBinds\ToggleBarks.cs" />
+    <Compile Include="Configuration\ModConfigurationManager.cs" />
+    <Compile Include="Configuration\SettingsUIPatches.cs" />
+    <Compile Include="Configuration\UI\OwlcatUITools.cs" />
+    <Compile Include="Configuration\Settings\ModHotkeySettingEntry.cs" />
+    <Compile Include="Configuration\Settings\ModSettingEntry.cs" />
+    <Compile Include="Configuration\Settings\ModToggleSettingEntry.cs" />
+    <Compile Include="Configuration\Settings\SettingStatus.cs" />
+    <Compile Include="AssemblyInfo.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
